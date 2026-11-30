@@ -93,10 +93,17 @@ Verify hardware detection:
 python -m src.utils.device
 ```
 
+## Dataset Exploration
+
+![NeuroLens Dataset Samples](assets/dataset_samples.png)
+
+For detailed information about the data pipeline,
+see [Data Engineering Documentation](docs/data_pipeline.md).
+
 ## Development Roadmap
 
 - [x] Phase 1 — Project Setup and Hardware Validation
-- [ ] Phase 2 — Data Engineering
+- [x] Phase 2 — Data Engineering
 - [ ] Phase 3 — NeuroLensNet Architecture
 - [ ] Phase 4 — Training and Optimization
 - [ ] Phase 5 — Evaluation and Benchmarking
