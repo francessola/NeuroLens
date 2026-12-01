@@ -100,6 +100,47 @@ python -m src.utils.device
 For detailed information about the data pipeline,
 see [Data Engineering Documentation](docs/data_pipeline.md).
 
+## NeuroLensNet V1
+
+A lightweight custom convolutional neural network built from scratch using PyTorch.
+
+| Specification | Value |
+|---|---|
+| Input resolution | 224 × 224 RGB |
+| Convolutional blocks | 4 |
+| Trainable parameters | 422,050 |
+| Parameter memory | 1.61 MiB (FP32) |
+| Output classes | 2 |
+| Intel XPU compatibility | Validated |
+| Automated tests | 12/12 passed |
+| Training status | Pending |
+
+### Architecture
+
+```text
+Input (3 × 224 × 224)
+        ↓
+ConvBlock 1 (32 × 112 × 112)
+        ↓
+ConvBlock 2 (64 × 56 × 56)
+        ↓
+ConvBlock 3 (128 × 28 × 28)
+        ↓
+ConvBlock 4 (256 × 14 × 14)
+        ↓
+Global Average Pooling
+        ↓
+Fully Connected (256 → 128)
+        ↓
+ReLU + Dropout
+        ↓
+Fully Connected (128 → 2)
+        ↓
+Classification Logits
+```
+
+For detailed architecture specifications and validation results, see [Model Architecture Documentation](docs/model_architecture.md).
+
 ## Development Roadmap
 
 - [x] Phase 1 — Project Setup and Hardware Validation
