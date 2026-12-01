@@ -145,7 +145,7 @@ For detailed architecture specifications and validation results, see [Model Arch
 
 - [x] Phase 1 — Project Setup and Hardware Validation
 - [x] Phase 2 — Data Engineering
-- [ ] Phase 3 — NeuroLensNet Architecture
+- [x] Phase 3 — NeuroLensNet Architecture
 - [ ] Phase 4 — Training and Optimization
 - [ ] Phase 5 — Evaluation and Benchmarking
 - [ ] Phase 6 — Interactive Dashboard
